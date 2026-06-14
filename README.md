@@ -1,0 +1,1 @@
+A command-line data cleaning and reporting tool built with Python. The application processes CSV and Excel files, removes duplicate records, validates data quality, generates reports, and exports cleaned datasets. Designed to automate repetitive data-cleaning tasks commonly performed in spreadsheet-based workflows.
